@@ -1,0 +1,4 @@
+- [x] Implement Evaluation component to display lecturer evaluations with criteria
+- [x] Add evaluation display for Teaching Performance, Knowledge, Ethics, and Comments
+- [x] Ensure evaluations are shown in a user-friendly format
+- [ ] Test the evaluation display in the dashboard
